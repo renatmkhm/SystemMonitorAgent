@@ -1,0 +1,52 @@
+{
+  "collectedAtUtc": "2026-05-14T12:00:00+00:00",
+  "hostname": "WORKSTATION-01",
+  "ipAddresses": [
+    "192.168.1.20",
+    "fe80::f8a1:2b3c:4d5e:6f70"
+  ],
+  "windowsVersion": "Microsoft Windows 11.0.26200",
+  "uptimeSeconds": 86400,
+  "cpuUsagePercent": 18.42,
+  "memory": {
+    "totalBytes": 34359738368,
+    "usedBytes": 17179869184,
+    "usedPercent": 50
+  },
+  "disks": [
+    {
+      "name": "C:\\",
+      "driveType": "Fixed",
+      "totalBytes": 512110190592,
+      "freeBytes": 218399744000
+    }
+  ],
+  "processes": [
+    {
+      "name": "explorer",
+      "id": 4312,
+      "workingSetBytes": 182681600
+    },
+    {
+      "name": "dotnet",
+      "id": 9240,
+      "workingSetBytes": 123904000
+    }
+  ],
+  "processChecks": [
+    {
+      "name": "explorer",
+      "isRunning": true,
+      "instanceCount": 1
+    },
+    {
+      "name": "sqlservr",
+      "isRunning": false,
+      "instanceCount": 0
+    }
+  ],
+  "agent": {
+    "name": "SystemMonitorAgent",
+    "version": "1.0.0.0"
+  }
+}

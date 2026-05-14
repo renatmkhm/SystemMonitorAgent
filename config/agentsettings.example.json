@@ -1,0 +1,16 @@
+{
+  "ApiUrl": "http://localhost:5000/api/monitor",
+  "CollectionIntervalSeconds": 30,
+  "ProcessesToCheck": [
+    "explorer",
+    "svchost",
+    "dotnet"
+  ],
+  "LogFilePath": "logs/system-monitor-agent.log",
+  "HttpTimeoutSeconds": 10,
+  "RetryQueueMaxItems": 100,
+  "Healthcheck": {
+    "Enabled": true,
+    "Port": 5055
+  }
+}
